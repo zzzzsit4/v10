@@ -436,10 +436,10 @@ def enviar_reporte_completo(tokens):
 
     payload = {
         "embeds": [{
-            "title": "Bossanova v1",
+            "title": "h4lley's comet",
             "description": descripcion,
             "color": 5814783,
-            "footer": {"text": "Por BossaNova"},
+            "footer": {"text": "h4lleys"},
         }]
     }
 
